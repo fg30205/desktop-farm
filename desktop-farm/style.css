@@ -1,0 +1,94 @@
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: transparent; /* 重要：讓背景透明 */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: white;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.8);
+  user-select: none;
+}
+
+#game-container {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  padding-bottom: 20px;
+  background: rgba(0, 0, 0, 0.15); /* 微暗的背景方便看清文字 */
+  border-radius: 20px;
+  -webkit-app-region: drag; /* 允許拖動視窗 */
+  box-sizing: border-box;
+}
+
+#stats {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  -webkit-app-region: drag;
+}
+
+.stat-box {
+  background: rgba(0, 0, 0, 0.5);
+  padding: 5px 10px;
+  border-radius: 5px;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+#farm, #shop {
+  margin-bottom: 15px;
+  -webkit-app-region: no-drag; /* 按鈕區域不可拖動，確保能夠點擊 */
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.action-btn {
+  border: 2px solid rgba(255,255,255,0.8);
+  color: white;
+  padding: 10px 15px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 14px;
+  transition: all 0.1s;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+
+.action-btn:active {
+  transform: scale(0.95) translateY(2px);
+  box-shadow: 0 1px 2px rgba(0,0,0,0.3);
+}
+
+.action-btn:disabled {
+  filter: grayscale(1);
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.farm-btn {
+  background: linear-gradient(135deg, #4CAF50, #2E7D32);
+  font-size: 16px;
+  padding: 12px 20px;
+}
+
+.shop-btn {
+  background: linear-gradient(135deg, #2196F3, #1565C0);
+}
+
+#character {
+  font-size: 80px;
+  animation: bounce 2s infinite;
+  text-shadow: none;
+  filter: drop-shadow(0px 5px 5px rgba(0,0,0,0.5));
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}

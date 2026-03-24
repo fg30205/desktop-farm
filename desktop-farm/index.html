@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Desktop Farm</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game-container">
+    <div id="stats">
+      <div class="stat-box">💰 金錢: $<span id="money">0</span></div>
+      <div class="stat-box">📈 收入: $<span id="income">0</span>/秒</div>
+    </div>
+    
+    <div id="shop">
+      <button id="buy-farm-btn" class="action-btn shop-btn">🏠 買農舍 ($50)</button>
+      <button id="buy-auto-btn" class="action-btn shop-btn">🤖 自動收穫機 ($200)</button>
+    </div>
+
+    <div id="farm">
+      <button id="harvest-btn" class="action-btn farm-btn">🥬 收成 (+10)</button>
+    </div>
+    
+    <div id="character">
+      🧑‍🌾
+    </div>
+  </div>
+  <script src="renderer.js"></script>
+</body>
+</html>
